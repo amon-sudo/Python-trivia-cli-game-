@@ -1,4 +1,5 @@
 import random
+from rich import print
 
 
 
@@ -18,7 +19,7 @@ def python_trivia_game():
     total_questions = 5
     score = 0
     # print(questions.items())
-    print("hello")
+    print("[white]HELLO, PLAY MY GAME TO DFETERMINE YOUR IQ[/white]")
     
     
     selected_questions = random.sample(questions_list, total_questions)
@@ -32,7 +33,7 @@ def python_trivia_game():
         correct_answer = questions[question]
         
         if user_answer == correct_answer.lower():
-            print("\n Correct you dummy")
+            print("\n [green] Correct you dummy [/green]")
             score+=1
             
         else:
@@ -40,7 +41,7 @@ def python_trivia_game():
         
     
     
-    print(f"Game Over!. Your Weird Score is {score}/5")
+    print(f"Game Over!. Your Weird Score is [yellow] {score}/5[/yellow] ")
     
     
 python_trivia_game()
