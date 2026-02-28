@@ -26,10 +26,21 @@ def python_trivia_game():
     for i, question in enumerate(selected_questions):
         print(f"{i +1}. {question}")
         
-        uer_answer = 
+        user_answer = input("Enter your weird Answer: ").lower().strip()
+        
+        
+        correct_answer = questions[question]
+        
+        if user_answer == correct_answer.lower():
+            print("\n Correct you dummy")
+            score+=1
+            
+        else:
+            print(f"Wrong answer you dummy, the correct answer is {correct_answer} ")
+        
     
     
-    
+    print(f"Game Over!. Your Weird Score is {score}/5")
     
     
 python_trivia_game()
